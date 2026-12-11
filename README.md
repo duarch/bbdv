@@ -4,13 +4,13 @@ Calcula e valida o **dígito verificador (DV)** de agências e contas do **Banco
 Zero dependências, ~1 KB, funciona no Node e no navegador.
 
 ```sh
-npm install bbdv
+npm install @duarch/bbdv
 ```
 
 ## Uso
 
 ```js
-import { calcular, validar, formatar } from 'bbdv';
+import { calcular, validar, formatar } from '@duarch/bbdv';
 
 calcular('1234');    // '3'
 calcular(1);         // '9'
@@ -22,14 +22,14 @@ formatar('1234');    // '1234-3'
 Com CommonJS (Node 20.19+ ou 22.12+):
 
 ```js
-const { calcular, validar } = require('bbdv');
+const { calcular, validar } = require('@duarch/bbdv');
 ```
 
 ### Pela linha de comando
 
 ```sh
-npx bbdv 1234      # 1234-3
-npx bbdv 1234-3    # 1234-3 válido
+npx @duarch/bbdv 1234      # 1234-3
+npx @duarch/bbdv 1234-3    # 1234-3 válido
 ```
 
 ## API
