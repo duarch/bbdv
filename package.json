@@ -1,0 +1,48 @@
+{
+  "name": "bbdv",
+  "version": "1.0.0",
+  "description": "Calcula e valida o dígito verificador (DV) de agências e contas do Banco do Brasil. Zero dependências.",
+  "keywords": [
+    "banco do brasil",
+    "bb",
+    "dv",
+    "digito verificador",
+    "agencia",
+    "conta",
+    "modulo 11",
+    "validacao",
+    "brasil"
+  ],
+  "license": "MIT",
+  "author": "duarch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duarch/bbdv.git"
+  },
+  "homepage": "https://github.com/duarch/bbdv#readme",
+  "bugs": "https://github.com/duarch/bbdv/issues",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "bbdv": "bin/bbdv.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
