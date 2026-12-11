@@ -1,6 +1,6 @@
 {
   "name": "@duarch/bbdv",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Calcula e valida o dígito verificador (DV) de agências e contas do Banco do Brasil. Zero dependências.",
   "keywords": [
     "banco do brasil",
