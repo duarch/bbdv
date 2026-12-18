@@ -1,11 +1,13 @@
 # bbdv
 [![npm](https://img.shields.io/npm/v/@duarch/bbdv)](https://www.npmjs.com/package/@duarch/bbdv)
 [![testes](https://img.shields.io/github/actions/workflow/status/duarch/bbdv/ci.yml?branch=main&label=testes)](https://github.com/duarch/bbdv/actions/workflows/ci.yml)
-[![tamanho](https://img.shields.io/npm/unpacked-size/@duarch/bbdv)](https://www.npmjs.com/package/@duarch/bbdv)
 [![licença](https://img.shields.io/npm/l/@duarch/bbdv)](LICENSE)
 [![Socket](https://badge.socket.dev/npm/package/@duarch/bbdv)](https://socket.dev/npm/package/@duarch/bbdv)
+[![tamanho](https://badgen.net/bundlephobia/minzip/@duarch/bbdv)](https://bundlephobia.com/package/@duarch/bbdv)
+
 Calcula e valida o **dígito verificador (DV)** de agências e contas do **Banco do Brasil**.
-Zero dependências, ~1 KB, funciona no Node e no navegador.
+
+Menos de 1KB minificado + gzip, sem dependências ([Bundlephobia](https://bundlephobia.com/package/@duarch/bbdv))
 
 ```sh
 npm install @duarch/bbdv
